@@ -2,7 +2,7 @@
 
 A simple, asynchronous load-testing script for chat-based web applications (e.g. OpenWeb-style LLM interfaces).
 
-**VERY IMPORTANT – FOR PERSONAL TESTING ONLY**  
+FOR PERSONAL TESTING ONLY
 This tool is strictly intended for testing **your own** local, development, or staging environments.  
 Running it against any third-party website without explicit permission is illegal (Denial-of-Service attack).
 
